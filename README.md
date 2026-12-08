@@ -73,6 +73,10 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 
 Most used languages: TypeScript · JavaScript · Python · Java
 
+### Activity breakdown (last year)
+
+![Activity breakdown: 76% Commits, 22% Pull requests, 2% Code review](activity-radar.svg)
+
 ## Currently
 
 - Building **CAPITALENS AI** — zero-cost, client-side investment tools for Indonesia
