@@ -1,10 +1,10 @@
-# Hi, I'm Karina ✨
+# Hi, I'm Karina
 
-Indonesian developer based in Jakarta 🇮🇩 — building web3 tools, financial apps, and little games, mostly in TypeScript & JavaScript.
+Indonesian developer based in Jakarta — building web3 tools, financial apps, and little games, mostly in TypeScript & JavaScript.
 
-> "santai dulu ga sih" 😹 — but the code ships anyway.
+> "santai dulu ga sih" — but the code ships anyway.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -54,7 +54,7 @@ Indonesian developer based in Jakarta 🇮🇩 — building web3 tools, financia
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F6821F?style=for-the-badge&logo=cloudflarepages&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -66,18 +66,20 @@ Indonesian developer based in Jakarta 🇮🇩 — building web3 tools, financia
 | [The Lamplighter's Last Night](https://github.com/minaverse/point-and-click-game) | Point-and-click adventure — a lighthouse, a keeper, and a cat | TypeScript |
 | [Rubik's Cube Solver](https://github.com/minaverse/rubiks-cube-solver) | Kociemba two-phase cube solver | TypeScript |
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-![Minaverse's GitHub stats](https://github-readme-stats.vercel.app/api?username=minaverse&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=minaverse&layout=compact&theme=tokyonight)
+![GitHub followers](https://img.shields.io/github/followers/minaverse?style=for-the-badge&logo=github)
+![Total stars](https://img.shields.io/github/stars/minaverse?style=for-the-badge)
 
-## 🌱 Currently
+Most used languages: TypeScript · JavaScript · Python · Java
 
-- 🔭 Building **CAPITALENS AI** — zero-cost, client-side investment tools for Indonesia
-- 📈 Watching **SOL** and learning on-chain analysis
-- 🎮 Entering game-dev bounties on make.fun
-- 📄 Exploring document AI: MarkItDown, Stirling-PDF, MinerU, Docling
+## Currently
 
-## 📫 Connect with me
+- Building **CAPITALENS AI** — zero-cost, client-side investment tools for Indonesia
+- Watching **SOL** and learning on-chain analysis
+- Entering game-dev bounties on make.fun
+- Exploring document AI: MarkItDown, Stirling-PDF, MinerU, Docling
 
-- 🐦 Twitter/X: [@shillerchain](https://twitter.com/shillerchain)
+## Connect with me
+
+- Twitter/X: [@shillerchain](https://twitter.com/shillerchain)
