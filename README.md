@@ -75,7 +75,7 @@ Most used languages: TypeScript · JavaScript · Python · Java
 
 ### Activity breakdown (last year)
 
-![Activity breakdown: 94% Commits, 6% Pull requests, 0% Code review, 0% Issues](activity-radar.svg)
+![Activity breakdown: 88% Commits, 6% Pull requests, 2% Code review, 4% Issues](activity-radar.svg)
 
 ## Currently
 
