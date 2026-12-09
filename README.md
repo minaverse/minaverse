@@ -29,14 +29,14 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 
 ![Apache ECharts](https://img.shields.io/badge/Apache_ECharts-AA344D?logo=apacheecharts&logoColor=white)
 ![Decimal.js](https://img.shields.io/badge/Decimal.js-2196F3)
-![Dexie.js](badges/dexie-js.svg)
+![Dexie.js](https://img.shields.io/badge/Dexie.js-FF8C00)
 ![Papa Parse](https://img.shields.io/badge/Papa_Parse-21A366)
 ![jsPDF](https://img.shields.io/badge/jsPDF-FF0000)
 ![simple-statistics](https://img.shields.io/badge/simple--statistics-333333)
 
 ### Testing & PWA
 
-![Vitest](badges/vitest.svg)
+![Vitest](https://img.shields.io/badge/Vitest-FCC72B?logo=vitest&logoColor=black)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white)
 
