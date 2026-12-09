@@ -68,7 +68,7 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 
 ## Open Source Contributions
 
-- **[openconvert](https://github.com/srinvokers/openconvert)** — file converter (FastAPI + Next.js). Reviewed the codebase and opened [PR #1](https://github.com/srinvokers/openconvert/pull/1) with 8 fixes (tests, CI, Docker, OCR streaming, formats contract), merged by the maintainer; plus 3 follow-up issues.
+- **[bluuconvert](https://github.com/srinvokers/bluuconvert)** — file converter (FastAPI + Next.js). Reviewed the codebase and opened [PR #1](https://github.com/srinvokers/bluuconvert/pull/1) with 8 fixes (tests, CI, Docker, OCR streaming, formats contract), merged by the maintainer; plus 3 follow-up issues.
 
 ## GitHub Stats
 
