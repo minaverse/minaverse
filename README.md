@@ -66,6 +66,10 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 | [The Lamplighter's Last Night](https://github.com/minaverse/point-and-click-game) | Point-and-click adventure — a lighthouse, a keeper, and a cat | TypeScript |
 | [Rubik's Cube Solver](https://github.com/minaverse/rubiks-cube-solver) | Kociemba two-phase cube solver | TypeScript |
 
+## Open Source Contributions
+
+- **[openconvert](https://github.com/srinvokers/openconvert)** — file converter (FastAPI + Next.js). Reviewed the codebase and opened [PR #1](https://github.com/srinvokers/openconvert/pull/1) with 8 fixes (tests, CI, Docker, OCR streaming, formats contract), merged by the maintainer; plus 3 follow-up issues.
+
 ## GitHub Stats
 
 ![GitHub followers](https://img.shields.io/github/followers/minaverse?logo=github)
@@ -75,7 +79,7 @@ Most used languages: TypeScript · JavaScript · Python · Java
 
 ### Activity breakdown (last year)
 
-![Activity breakdown: 88% Commits, 6% Pull requests, 2% Code review, 4% Issues](activity-radar.svg)
+![Activity breakdown: 91% Commits, 5% Pull requests, 1% Code review, 3% Issues](activity-radar.svg)
 
 ## Currently
 
