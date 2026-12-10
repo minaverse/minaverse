@@ -58,6 +58,7 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 
 | Project | What it is | Stack |
 |---|---|---|
+| [SolSafe](https://github.com/minaverse/solsafe) | Solana token safety checker — risk score, holders, locked liquidity, live price & chart — [live](https://minaverse.github.io/solsafe/) | JavaScript · RugCheck · DexScreener · GeckoTerminal |
 | [CAPITALENS AI](https://github.com/minaverse/capitalens-ai) | Indonesian-first investment simulation & AI financial intelligence — [live demo](https://capitalens-ai.pages.dev) | React · TypeScript · ECharts · Dexie.js |
 | [Multi-Wallet Balance Dashboard](https://github.com/minaverse/multi-wallet-balance-dashboard) | Balances across EVM + Solana wallets in one dashboard — [live](https://minaverse.github.io/multi-wallet-balance-dashboard/) | JavaScript · Solana RPC · CoinGecko |
 | [DCA Simulator](https://github.com/minaverse/dca-simulator) | Crypto dollar-cost averaging simulator with real historical prices — [live](https://minaverse.github.io/dca-simulator/) | JavaScript · Coinbase API |
