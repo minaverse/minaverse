@@ -1,8 +1,15 @@
-# Hi, I'm Karina
+# Hi, I'm Sabar Riyanto
 
-Indonesian developer based in Jakarta — building web3 tools, financial apps, and little games, mostly in TypeScript & JavaScript.
+Indonesian web developer based in Jakarta, building digital tools, financial apps, and web3 utilities, mostly in TypeScript and JavaScript.
 
-> "santai dulu ga sih" — but the code ships anyway.
+- Portfolio: [minaverse.tech](https://minaverse.tech/)
+- Blog: [blog.minaverse.tech](https://blog.minaverse.tech/)
+
+## Latest Writing
+
+- [When the Economy Grows but the Market Loses Confidence](https://blog.minaverse.tech/artikel/when-the-economy-grows-but-the-market-loses-confidence/) — a neutral, both-sides reading of Indonesia's red IHSG report card in 2026
+- [Too Rich for Help, Too Poor for Peace](https://blog.minaverse.tech/artikel/too-rich-for-help-too-poor-for-peace/) — Indonesia's shrinking middle class, stacked taxes, and leaking subsidies
+- [A State Afraid of Its Own Timeline](https://blog.minaverse.tech/artikel/a-state-afraid-of-its-own-timeline/) — the Broadcasting Bill, content takedowns, and press freedom
 
 ## Tech Stack
 
@@ -58,14 +65,13 @@ Indonesian developer based in Jakarta — building web3 tools, financial apps, a
 
 | Project | What it is | Stack |
 |---|---|---|
-| [SolSafe](https://github.com/minaverse/solsafe) | Solana token safety checker — risk score, holders, locked liquidity, live price & chart — [live](https://minaverse.github.io/solsafe/) | JavaScript · RugCheck · DexScreener · GeckoTerminal |
-| [CAPITALENS AI](https://github.com/minaverse/capitalens-ai) | Indonesian-first investment simulation & AI financial intelligence — [live demo](https://capitalens-ai.pages.dev) | React · TypeScript · ECharts · Dexie.js |
-| [Multi-Wallet Balance Dashboard](https://github.com/minaverse/multi-wallet-balance-dashboard) | Balances across EVM + Solana wallets in one dashboard — [live](https://minaverse.github.io/multi-wallet-balance-dashboard/) | JavaScript · Solana RPC · CoinGecko |
-| [DCA Simulator](https://github.com/minaverse/dca-simulator) | Crypto dollar-cost averaging simulator with real historical prices — [live](https://minaverse.github.io/dca-simulator/) | JavaScript · Coinbase API |
-| [Event Management](https://github.com/minaverse/event-management) | Event calendar & progress tracker for a government institution — [live](https://minaverse.github.io/event-management/) | JavaScript |
-| [Starlight Cartographer](https://github.com/minaverse/space-exploration-game) | Space exploration game — survey 6 planets before the clock runs out | TypeScript |
-| [The Lamplighter's Last Night](https://github.com/minaverse/point-and-click-game) | Point-and-click adventure — a lighthouse, a keeper, and a cat | TypeScript |
-| [Rubik's Cube Solver](https://github.com/minaverse/rubiks-cube-solver) | Kociemba two-phase cube solver | TypeScript |
+| [CAPITALENS AI](https://github.com/minaverse/capitalens-ai) | Indonesian-first, zero-cost investment simulation and financial intelligence that runs fully in the browser — [live](https://capitalens-ai.pages.dev) | React · TypeScript · ECharts · Dexie.js |
+| [SolSafe](https://github.com/minaverse/solsafe) | Solana token safety checker — risk score, holders, locked liquidity, wallet scan, live price and chart — [live](https://minaverse.github.io/solsafe/) | JavaScript · RugCheck · DexScreener · GeckoTerminal |
+| [DCA Simulator](https://github.com/minaverse/dca-simulator) | Crypto dollar-cost averaging simulator with real historical prices — [live](https://minaverse.github.io/dca-simulator/) | JavaScript · Gate.io |
+| [Multi-Wallet Balance Dashboard](https://github.com/minaverse/multi-wallet-balance-dashboard) | Balances across EVM and Solana wallets in one read-only dashboard — [live](https://minaverse.github.io/multi-wallet-balance-dashboard/) | JavaScript · Solana RPC · CoinGecko |
+| [Event Management](https://github.com/minaverse/event-management) | Event calendar and progress tracker for a government institution — [live](https://minaverse.github.io/event-management/) | JavaScript |
+| [Portfolio](https://github.com/minaverse/minaverse.github.io) | Personal portfolio, bilingual ID/EN with dark and light modes — [live](https://minaverse.tech/) | HTML · CSS · JavaScript |
+| [Blog](https://github.com/minaverse/blog) | Personal blog on economy, politics, and technology — [live](https://blog.minaverse.tech/) | HTML · CSS · JavaScript |
 
 ## Open Source Contributions
 
@@ -85,10 +91,14 @@ Most used languages: TypeScript · JavaScript · Python · Java
 ## Currently
 
 - Building **CAPITALENS AI** — zero-cost, client-side investment tools for Indonesia
+- Writing on economy, politics, and technology at [blog.minaverse.tech](https://blog.minaverse.tech/)
 - Watching **SOL** and learning on-chain analysis
 - Entering game-dev bounties on make.fun
-- Exploring document AI: MarkItDown, Stirling-PDF, MinerU, Docling
 
 ## Connect with me
 
-- Twitter/X: [@shillerchain](https://twitter.com/shillerchain)
+- Portfolio: [minaverse.tech](https://minaverse.tech/)
+- Blog: [blog.minaverse.tech](https://blog.minaverse.tech/)
+- LinkedIn: [Sabar Riyanto](https://www.linkedin.com/in/sabar-r/)
+- X: [@shillerchain](https://twitter.com/shillerchain)
+- Email: [sabarr70@gmail.com](mailto:sabarr70@gmail.com)
