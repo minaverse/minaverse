@@ -5,12 +5,6 @@ Indonesian web developer based in Jakarta, building digital tools, financial app
 - Portfolio: [minaverse.tech](https://minaverse.tech/)
 - Blog: [blog.minaverse.tech](https://blog.minaverse.tech/)
 
-## Latest Writing
-
-- [When the Economy Grows but the Market Loses Confidence](https://blog.minaverse.tech/artikel/when-the-economy-grows-but-the-market-loses-confidence/) — a neutral, both-sides reading of Indonesia's red IHSG report card in 2026
-- [Too Rich for Help, Too Poor for Peace](https://blog.minaverse.tech/artikel/too-rich-for-help-too-poor-for-peace/) — Indonesia's shrinking middle class, stacked taxes, and leaking subsidies
-- [A State Afraid of Its Own Timeline](https://blog.minaverse.tech/artikel/a-state-afraid-of-its-own-timeline/) — the Broadcasting Bill, content takedowns, and press freedom
-
 ## Tech Stack
 
 ### Languages
