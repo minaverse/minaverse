@@ -1,6 +1,6 @@
 # Hi, I'm Sabar Riyanto
 
-Indonesian web developer based in Jakarta, building digital tools, financial apps, and web3 utilities, mostly in TypeScript and JavaScript.
+Indonesian developer based in Jakarta, building digital tools, financial apps, Android apps, and web3 utilities, mostly in TypeScript, JavaScript, and Kotlin.
 
 - Portfolio: [minaverse.tech](https://minaverse.tech/)
 - Blog: [blog.minaverse.tech](https://blog.minaverse.tech/)
@@ -85,7 +85,7 @@ Indonesian web developer based in Jakarta, building digital tools, financial app
 ![GitHub followers](https://img.shields.io/github/followers/minaverse?logo=github)
 ![Total stars](https://img.shields.io/github/stars/minaverse)
 
-Most used languages: TypeScript · JavaScript · Python · Java
+Most used languages: TypeScript · JavaScript · Kotlin · Python
 
 ### Activity breakdown (last year)
 
@@ -93,10 +93,10 @@ Most used languages: TypeScript · JavaScript · Python · Java
 
 ## Currently
 
-- Building **CAPITALENS AI** — zero-cost, client-side investment tools for Indonesia
+- Focused on building Android apps with Kotlin and Jetpack Compose
+- Shipping **UangKu** v1.0.0 — offline-first Android money tracker, no login and no internet permission
+- Maintaining **CAPITALENS AI** and other zero-cost, client-side tools for Indonesia
 - Writing on economy, politics, and technology at [blog.minaverse.tech](https://blog.minaverse.tech/)
-- Watching **SOL** and learning on-chain analysis
-- Entering game-dev bounties on make.fun
 
 ## Connect with me
 
