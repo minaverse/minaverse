@@ -59,7 +59,7 @@ Indonesian web developer based in Jakarta, building digital tools, financial app
 
 | Project | What it is | Stack |
 |---|---|---|
-| [UangKu](https://github.com/minaverse/uangku) | Offline-first Android money tracker with budget, reports, savings goals, and on-device receipt scanning — [download APK](https://github.com/minaverse/uangku/releases/latest) | Kotlin · Jetpack Compose · ML Kit |
+| [UangKu](https://github.com/minaverse/uangku) | Offline-first Android money tracker v1.0.0 with budget, reports, savings goals, card themes with custom wallpaper, and on-device receipt scanning, around 24 MB — [download APK](https://github.com/minaverse/uangku/releases/latest) | Kotlin · Jetpack Compose · ML Kit |
 | [CAPITALENS AI](https://github.com/minaverse/capitalens-ai) | Indonesian-first, zero-cost investment simulation and financial intelligence that runs fully in the browser — [live](https://capitalens-ai.pages.dev) | React · TypeScript · ECharts · Dexie.js |
 | [SolSafe](https://github.com/minaverse/solsafe) | Solana token safety checker — risk score, holders, locked liquidity, wallet scan, live price and chart — [live](https://minaverse.github.io/solsafe/) | JavaScript · RugCheck · DexScreener · GeckoTerminal |
 | [DCA Simulator](https://github.com/minaverse/dca-simulator) | Crypto dollar-cost averaging simulator with real historical prices — [live](https://minaverse.github.io/dca-simulator/) | JavaScript · Gate.io |
