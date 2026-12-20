@@ -67,7 +67,7 @@ Indonesian developer based in Jakarta, building digital tools, financial apps, A
 
 | Project | What it is | Stack |
 |---|---|---|
-| [UangKu](https://github.com/minaverse/uangku) | Android money tracker v1.4.0 with budget, reports, savings goals, card themes with custom wallpaper, on-device receipt scanning, online update check, exchange rates, and 8 languages, around 24 MB — [download APK](https://github.com/minaverse/uangku/releases/latest) | Kotlin · Jetpack Compose · ML Kit |
+| [UangKu](https://github.com/minaverse/uangku) | Android money tracker v1.5.0 (Android 10+) with local data and no login, split bill, debt tracking, Your Recap, budget, reports, savings goals, card themes with custom wallpaper, and on-device receipt scanning, around 24 MB — [download APK](https://github.com/minaverse/uangku/releases/latest) | Kotlin · Jetpack Compose · ML Kit |
 | [CAPITALENS AI](https://github.com/minaverse/capitalens-ai) | Indonesian-first, zero-cost investment simulation and financial intelligence that runs fully in the browser — [live](https://capitalens-ai.pages.dev) | React · TypeScript · ECharts · Dexie.js |
 | [SolSafe](https://github.com/minaverse/solsafe) | Solana token safety checker — risk score, holders, locked liquidity, wallet scan, live price and chart — [live](https://minaverse.github.io/solsafe/) | JavaScript · RugCheck · DexScreener · GeckoTerminal |
 | [DCA Simulator](https://github.com/minaverse/dca-simulator) | Crypto dollar-cost averaging simulator with real historical prices — [live](https://minaverse.github.io/dca-simulator/) | JavaScript · Gate.io |
@@ -94,7 +94,7 @@ Most used languages: TypeScript · JavaScript · Kotlin · Python
 ## Currently
 
 - Focused on building Android apps with Kotlin and Jetpack Compose
-- Shipping **UangKu** v1.4.0 — Android money tracker with local data, no login, online update check, exchange rates, and 8 languages
+- Shipping **UangKu** v1.5.0 — Android money tracker with local data and no login; internet only for update checks and exchange rates
 - Maintaining **CAPITALENS AI** and other zero-cost, client-side tools for Indonesia
 - Writing on economy, politics, and technology at [blog.minaverse.tech](https://blog.minaverse.tech/)
 
