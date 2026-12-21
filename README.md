@@ -36,11 +36,7 @@ Indonesian developer based in Jakarta, building digital tools, financial apps, A
 ![GitHub followers](https://img.shields.io/github/followers/minaverse?logo=github)
 ![Total stars](https://img.shields.io/github/stars/minaverse)
 
-Most used languages: Kotlin · TypeScript · JavaScript · HTML · CSS
-
-### Activity breakdown (last year)
-
-![Activity breakdown: 91% Commits, 5% Pull requests, 1% Code review, 3% Issues](activity-radar.svg)
+![Minaverse's GitHub Stats](https://github-readme-stats.vercel.app/api?username=minaverse&show_icons=true)
 
 ## Currently
 
